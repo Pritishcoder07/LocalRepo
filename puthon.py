@@ -1,2 +1,2 @@
-print("Hello, Pritish")
+print("Hello, World!")
 print("Age: 20")
